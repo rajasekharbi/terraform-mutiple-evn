@@ -7,14 +7,15 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "practice-s3-buket-123"
-    key    = "workspace-demo-16"
-    region = "us-east-1"
-    use_lockfile = true
-    encrypt = true
+   bucket = "practice-s3-52525"
+   key    = "workspace-demo"
+   region = "us-east-1"
+   use_lockfile = true
+   encrypt = true
   }
 }
 
 provider "aws" {
   region = "us-east-1"
 }
+
